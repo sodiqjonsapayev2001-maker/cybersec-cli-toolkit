@@ -17,6 +17,6 @@ Python dasturlash tilining asosiy konstruksiyalari (`while`, `for`, `if/elif/els
 Kompyuteringizda **Python 3.x** o'rnatilgan bo'lishi kifoya.
 
 ```bash
-git clone [https://github.com/sodiqjonsapayev2001-maker/cybersec-cli-toolkit.git](https://github.com/SIZNING_USERNAME/cybersec-cli-toolkit.git)
+git clone [https://github.com/sodiqjonsapayev2001-maker/cybersec-cli-toolkit.git](https://github.com/sodiqjonsapayev2001-maker/cybersec-cli-toolkit.git)
 cd cybersec-cli-toolkit
 python cyber_toolkit.py
